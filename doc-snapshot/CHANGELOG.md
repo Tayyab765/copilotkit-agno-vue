@@ -4,6 +4,18 @@ What each `drift.mjs --sync` took into the snapshot (newest first).
 
 ## 2026-12-04
 
+- https://docs.copilotkit.ai/agno/generative-ui/components: NEW new (+793 / -0)
+- https://docs.copilotkit.ai/agno/generative-ui/components/surfaces: NEW new (+427 / -0)
+- https://docs.copilotkit.ai/agno/generative-ui/components/state-and-actions: NEW new (+566 / -0)
+- https://docs.copilotkit.ai/agno/generative-ui/components/theming: NEW new (+203 / -0)
+- https://docs.copilotkit.ai/agno/generative-ui/components/catalogs: NEW new (+565 / -0)
+- https://docs.copilotkit.ai/agno/generative-ui/components/standard-catalog: NEW new (+235 / -0)
+- https://docs.copilotkit.ai/agno/generative-ui/components/transports: NEW new (+141 / -0)
+- https://docs.copilotkit.ai/agno/generative-ui/components/from-a2ui: NEW new (+278 / -0)
+- https://docs.copilotkit.ai/agno/generative-ui/components/markdown-mode: NEW new (+188 / -0)
+
+## 2026-12-04
+
 - prebuilt-components: NEW new (+67 / -0)
 - prebuilt-components/copilot-threads-drawer: NEW new (+244 / -0)
 - custom-look-and-feel/headless-ui: NEW new (+184 / -0)

@@ -208,3 +208,4 @@ Never 3000 / 8000 (QA-RULES §4). A new repo takes a free block and is added to 
 |  | 8620 | runtime (my-copilot-app/server.agno.ts, one CopilotRuntime per path prefix; doc: 8200) |
 |  | 8621 | Agno AgentOS (backend/agent_server.py): one AGUI interface per page agent at /<name>/agui |
 |  | 8622 | the Vue quickstart's own server.ts (BuiltInAgent, quickstart route only; doc: 8200, via PORT) |
+|  | 8623 | Components and surfaces page's own server.ts (my-copilot-app/server.genui.ts, BuiltInAgent + TanStack AI; doc: 8200, hardcoded) |

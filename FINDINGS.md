@@ -1,7 +1,7 @@
 # Findings: CopilotKit docs, Agno + Vue
 
 Open doc defects for https://docs.copilotkit.ai/vue/agno (Vue 3 + Vite frontend, Agno Python backend). Page statuses come from the team testing doc (Agno > Guides (Vue)); defects below are from the team doc and from building each page verbatim in this harness.
-Stack: @copilotkit/vue 1.91.0, @copilotkit/runtime 1.91.0 (npm latest), @ag-ui/client 1.0.5, vue 3.5.46, vite 8.3.8; agno 3.3.0, ag-ui-protocol 1.0.0, fastapi 0.165.1, uvicorn 0.55.0; Python 3.13, Node 24.21.0, npm 12.2.0; Microsoft Windows 11 Home. Docs: https://docs.copilotkit.ai/vue/agno (snapshot 2026-12-04).
+Stack: @copilotkit/vue 1.91.0, @copilotkit/runtime 1.91.0 (npm latest), @ag-ui/client 1.0.5, vue 3.5.46, vite 8.3.8; agno 3.3.0, ag-ui-protocol 1.0.0, fastapi 0.165.1, uvicorn 0.55.0; Python 3.13, Node 24.21.0, npm 12.2.0; Microsoft Windows 11 Home. Docs: https://docs.copilotkit.ai/vue/agno and https://docs.copilotkit.ai/agno/generative-ui/components (Vue tabs) (snapshot 2026-12-04).
 
 ## Dev blockers
 
@@ -28,5 +28,9 @@ Stack: @copilotkit/vue 1.91.0, @copilotkit/runtime 1.91.0 (npm latest), @ag-ui/c
 - **#11** Prebuilt Components / Threads Drawer: `agent-id` "my-agent" / "support" that nothing registers.
 - **#12** Quickstart: the page sets up `BuiltInAgent` only and says "use your framework's quickstart" for an existing agent (no link); no Vue page shows how to serve an Agno agent to Copilot Runtime.
 - **#13** Slots: two different snippets are both titled `SupportChat.vue`.
+- **#14** Components and surfaces / Catalogs: the Declarative pages are not in the Vue sidebar (only under /agno with Vue tabs); `server.ts` hardcodes `.listen(8200)` with no `PORT` override; `shop-ui.ts` imports `zod`, which no install step adds.
+- **#15** Surfaces: `Product` ("../product") and `ProductRow.vue`, the surface's fallback, are never shown.
+- **#16** State and actions: `src/shop-ui.ts` is shown as two partial snippets to merge, without the `z` / `createGenerativeUI` / `ProductCard` imports; `useCartStore` ("./cart-store") is never shown, and no provider is shown.
+- **#17** Adopt from A2UI: the After `appUI` uses `Airport` and `Arrow`, never shown, and `z` without importing it.
 
 ## Build-only

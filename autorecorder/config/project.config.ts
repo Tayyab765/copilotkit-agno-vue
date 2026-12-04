@@ -104,6 +104,9 @@ export const PROJECT: ProjectConfig = {
 
 /** Absolute doc URL for a page's `docPath`. */
 export function docUrlFor(docPath: string): string {
+  // CHANGED: a docPath may be a full URL: the Declarative pages (Components and surfaces) sit under
+  // /agno/generative-ui/components with Vue tabs, not under /vue/agno (drift.mjs reads them the same way).
+  if (/^https?:\/\//.test(docPath)) return docPath;
   return `${PROJECT.docBaseUrl.replace(/\/$/, '')}/${docPath.replace(/^\//, '')}`;
 }
 

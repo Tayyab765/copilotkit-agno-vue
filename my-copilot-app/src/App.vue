@@ -18,6 +18,16 @@ const routes: Record<string, unknown> = {
   "/tool-based": page(() => import("./pages/ToolBasedApp.vue")),
   "/tool-rendering": page(() => import("./pages/ToolRenderingApp.vue")),
   "/mcp-apps": page(() => import("./pages/McpAppsApp.vue")),
+  // declarative generative UI (Components and surfaces)
+  "/components": page(() => import("./pages/declarative/ComponentsApp.vue")),
+  "/components-surfaces": page(() => import("./pages/declarative/SurfacesApp.vue")),
+  "/components-catalogs": page(() => import("./pages/declarative/CatalogsApp.vue")),
+  "/components-standard-catalog": page(() => import("./pages/declarative/StandardCatalogApp.vue")),
+  "/components-state-actions": page(() => import("./pages/declarative/StateActionsApp.vue")),
+  "/components-theming": page(() => import("./pages/declarative/ThemingApp.vue")),
+  "/components-transports": page(() => import("./pages/declarative/TransportsApp.vue")),
+  "/components-markdown-mode": page(() => import("./pages/declarative/MarkdownModeApp.vue")),
+  "/components-from-a2ui": page(() => import("./pages/declarative/FromA2uiApp.vue")),
   // interactivity pages
   "/shared-state": page(() => import("./pages/SharedStateApp.vue")),
   "/shared-state-rendering": page(() => import("./pages/RenderingInAppApp.vue")),

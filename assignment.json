@@ -185,6 +185,152 @@
    "links": []
   },
   {
+   "id": "components",
+   "label": "Components and surfaces",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": false,
+   "docPath": "https://docs.copilotkit.ai/agno/generative-ui/components",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    14
+   ],
+   "notes": [
+    "Agno main sidebar, Generative UI > Declarative (Vue tabs); not in the Vue sidebar. Owner (2026-12-04): in scope.",
+    "Team doc: ✅."
+   ],
+   "links": []
+  },
+  {
+   "id": "components-surfaces",
+   "label": "Surfaces",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/agno/generative-ui/components/surfaces",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    15
+   ],
+   "notes": [
+    "Team doc: ✅ Working."
+   ],
+   "links": []
+  },
+  {
+   "id": "components-catalogs",
+   "label": "Catalogs",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/agno/generative-ui/components/catalogs",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    14
+   ],
+   "notes": [
+    "Team doc: ✅."
+   ],
+   "links": []
+  },
+  {
+   "id": "components-standard-catalog",
+   "label": "Standard catalog",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/agno/generative-ui/components/standard-catalog",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Team doc: ✅. Overview page only; the per-component pages are out of scope (owner, 2026-12-04)."
+   ],
+   "links": []
+  },
+  {
+   "id": "components-state-actions",
+   "label": "State and actions",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/agno/generative-ui/components/state-and-actions",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    16
+   ],
+   "notes": [
+    "Team doc row is blank; owner (2026-12-04): ✅."
+   ],
+   "links": []
+  },
+  {
+   "id": "components-theming",
+   "label": "Theming",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/agno/generative-ui/components/theming",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Team doc: ✅."
+   ],
+   "links": []
+  },
+  {
+   "id": "components-transports",
+   "label": "Transports",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/agno/generative-ui/components/transports",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Team doc: ✅."
+   ],
+   "links": []
+  },
+  {
+   "id": "components-markdown-mode",
+   "label": "Markdown mode",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/agno/generative-ui/components/markdown-mode",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Team doc: ✅ Working."
+   ],
+   "links": []
+  },
+  {
+   "id": "components-from-a2ui",
+   "label": "Adopt from A2UI",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/agno/generative-ui/components/from-a2ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    17
+   ],
+   "notes": [
+    "Team doc: ✅."
+   ],
+   "links": []
+  },
+  {
    "id": "shared-state",
    "label": "Shared State",
    "kind": "guide",

@@ -27,6 +27,8 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   hitl: clickThroughAction(/Tomorrow at 09:00/, 12_000),
   'governed-actions': clickThroughAction('Approve and run', 12_000),
   'shared-state-rendering': runRenderingInAppAction,
+  // declarative generative UI: State and actions clicks the card's own Add to cart button
+  'components-state-actions': clickThroughAction('Add to cart', 6_000),
 };
 
 /** Pages with no standard chat input: wait on what they do have, not the 30s input timeout. */
