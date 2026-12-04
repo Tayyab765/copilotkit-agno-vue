@@ -1,0 +1,20 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Agno agents over AG-UI for the CopilotKit Vue docs harness."
+requires-python = ">=3.13"
+# The Vue quickstart installs no Python packages (BuiltInAgent). Packages the Agno pages' code imports:
+# agno + AG-UI (Agno quickstart: uv add agno fastapi uvicorn openai ag-ui-protocol).
+dependencies = [
+    "agno",
+    "openai",
+    "ag-ui-protocol",
+    "fastapi",
+    "uvicorn",
+    "python-dotenv",  # ADDED: the Sub-agents and Tool Rendering files import dotenv; no page installs it
+    "sqlalchemy[asyncio]",  # HITL page: `pip install sqlalchemy` (SqliteDb)
+    "python-multipart",  # ADDED: AgentOS needs it at start; no install step adds it
+]
+
+[tool.uv]
+package = false

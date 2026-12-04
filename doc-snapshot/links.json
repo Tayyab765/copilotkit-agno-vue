@@ -1,0 +1,59 @@
+{
+ "root": "vue/agno",
+ "savedAt": "2026-12-04",
+ "pages": {
+  "/vue/agno/telemetry": [],
+  "/vue/agno/build-with-agents": [],
+  "/vue/agno/webmcp": [
+   "/vue/agno/frontend-tools"
+  ],
+  "/vue/agno": [
+   "/vue/agno/backend/copilot-runtime",
+   "/vue/agno/inspector"
+  ],
+  "/vue/agno/multi-agent/subagents": [
+   "/vue/agno/shared-state",
+   "/vue/agno/shared-state/streaming"
+  ],
+  "/vue/agno/frontend-tools": [],
+  "/vue/agno/custom-look-and-feel/headless-ui": [],
+  "/vue/agno/headless-threads": [
+   "/vue/agno/intelligence/quickstart",
+   "/vue/agno/intelligence/self-hosting",
+   "/vue/agno/intelligence/threads-explained",
+   "/vue/agno/threads-import"
+  ],
+  "/vue/agno/prebuilt-components": [],
+  "/vue/agno/custom-look-and-feel/slots": [],
+  "/vue/agno/community-frameworks": [],
+  "/vue/agno/prebuilt-components/copilot-threads-drawer": [],
+  "/vue/agno/generative-ui/tool-rendering": [],
+  "/vue/agno/shared-state/agent-readonly": [],
+  "/vue/agno/shared-state": [],
+  "/vue/agno/shared-state/rendering-in-app": [],
+  "/vue/agno/generative-ui/mcp-apps": [],
+  "/vue/agno/generative-ui/tool-based": [],
+  "/vue/agno/vs-code-extension": [
+   "/vue/agno/troubleshooting/event-inspector"
+  ],
+  "/vue/agno/human-in-the-loop": [],
+  "/vue/agno/human-in-the-loop/governed-actions": [],
+  "/vue/agno/inspector": [
+   "/vue/agno/AG-UI-Streams",
+   "/vue/agno/agent-config",
+   "/vue/agno/agentic-protocols/ag-ui",
+   "/vue/agno/backend/copilot-runtime",
+   "/vue/agno/backend/runtime-endpoints",
+   "/vue/agno/frontend-tools",
+   "/vue/agno/headless-threads",
+   "/vue/agno/intelligence/overview",
+   "/vue/agno/intelligence/quickstart",
+   "/vue/agno/learning",
+   "/vue/agno/quickstart",
+   "/vue/agno/shared-state",
+   "/vue/agno/shared-state/agent-readonly",
+   "/vue/agno/troubleshooting/debug-mode",
+   "/vue/agno/vs-code-extension"
+  ]
+ }
+}
