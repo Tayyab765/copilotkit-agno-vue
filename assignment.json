@@ -198,7 +198,8 @@
    ],
    "notes": [
     "Agno main sidebar, Generative UI > Declarative (Vue tabs); not in the Vue sidebar. Owner (2026-12-04): in scope.",
-    "Team doc: ✅."
+    "Team doc: ✅.",
+    "Runs on the Agno stand-in agent (not the page's step 2 BuiltInAgent); doc prompt, probe 2026-12-10: 2/2 pass."
    ],
    "links": []
   },

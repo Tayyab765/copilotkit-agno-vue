@@ -13,9 +13,12 @@ export const PAGES_DECLARATIVE: PageDefinition[] = [
     id: 'components', name: 'Components and surfaces (Vue)', videoName: 'Components', videoFile: '18-Components',
     docPath: DOC, route: '/components',
     ideFile: `${P}/ComponentsApp.vue`, startLine: 1, endLine: 18,
-    extraTabs: [{ filePath: 'my-copilot-app/server.genui.ts', startLine: 1, endLine: 40 }],
-    prompt: 'Show me a card with three quick facts about the Moon.',
+    extraTabs: [STANDIN],
+    prompt: 'Compare the Starter, Team, and Enterprise plans in a table',
+    // The doc's step 4 prompt verbatim; if the agent asks which product first, the reader answers it.
+    prompts: ['Compare the Starter, Team, and Enterprise plans in a table', 'Any example plans are fine: make up the prices, seats and support, and render it with generative UI.'],
     waitAfterPromptMs: 6000,
+    expectUi: [{ name: 'plans-table', selector: '.a2ui-surface table, [data-generative-ui-surface] table' }],
   },
   {
     id: 'components-surfaces', name: 'Surfaces (Vue)', videoName: 'ComponentsSurfaces', videoFile: '19-ComponentsSurfaces',

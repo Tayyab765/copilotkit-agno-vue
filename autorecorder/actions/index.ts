@@ -13,6 +13,7 @@ import {
   runHeadlessUiAction,
   runRenderingInAppAction,
   runSlotsAction,
+  twoTurnSurfaceAction,
 } from './agno.actions';
 
 /** Keys are page ids from `config/pages.config.ts`. Doctor flags any orphans. */
@@ -28,6 +29,8 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   'governed-actions': clickThroughAction('Approve and run', 12_000),
   'shared-state-rendering': runRenderingInAppAction,
   // declarative generative UI: State and actions clicks the card's own Add to cart button
+  // Components and surfaces: the doc's prompt, the reader's answer if the agent asks, then the table must render
+  components: twoTurnSurfaceAction('.a2ui-surface table'),
   'components-state-actions': clickThroughAction('Add to cart', 6_000),
 };
 
