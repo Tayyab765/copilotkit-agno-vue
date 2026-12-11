@@ -423,7 +423,8 @@
     4
    ],
    "notes": [
-    "Issue (team doc, minor): OrderSearch.vue calls searchOrders(), which the page never defines."
+    "Issue (team doc, minor): OrderSearch.vue calls searchOrders(), which the page never defines.",
+    "Doc rewritten 2026-12-11 (drift HIGH): \"Add webmcp: true\" now uses webmcp: true (was annotations/readOnlyHint), core webmcp.ts likewise, deleteOrder snippet shortened; harness updated verbatim."
    ],
    "links": []
   },

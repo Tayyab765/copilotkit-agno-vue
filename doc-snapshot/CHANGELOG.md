@@ -37,3 +37,7 @@ What each `drift.mjs --sync` took into the snapshot (newest first).
 - inspector: NEW new (+360 / -0)
 - vs-code-extension: NEW new (+125 / -0)
 - sidebar: baseline saved (23 pages)
+
+## 2026-12-11 (webmcp)
+
+- webmcp: HIGH code, structure (+113 / -127)

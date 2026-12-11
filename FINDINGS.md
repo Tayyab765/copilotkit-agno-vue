@@ -18,7 +18,7 @@ Stack: @copilotkit/vue 1.91.0, @copilotkit/runtime 1.91.0 (npm latest), @ag-ui/c
 ## Minor notes
 
 - **#3** HITL Overview: the install step names only `sqlalchemy`; team doc: `uv add greenlet` was needed. The agent snippet declares `offerOptions` while the page's Vue tool is `schedule_meeting`, and it says Agno's AG-UI interface never forwards the request's tools (agno 3.3.0 forwards them to local agents).
-- **#4** WebMCP: `searchOrders()` (the reader's own app function) is never defined; stubbed in the harness. "Keep one tool private" shows a React `DeleteOrder.tsx` on the Vue page.
+- **#4** WebMCP: `searchOrders()` (the reader's own app function) is never defined; stubbed in the harness. (Page rewritten 2026-12-11: the React `DeleteOrder.tsx` block is gone; the `webmcp: false` example is now a bare `useFrontendTool` call, and `deleteOrder` is never defined.)
 - **#5** Headless Threads: `server.ts` uses `agent` and `verifyAppSession` without defining them.
 - **#6** All pages: `runtime-url="/api/copilotkit"` 404s on Vite (no proxy shown, the quickstart's runtime is on `:8200`).
 - **#7** Shared State: the agent section says "Not available for Agno yet" and shows no Agno agent; the harness uses a stand-in that writes `notes`.
